@@ -22,7 +22,8 @@ func defaultForLexicon(lexiconName string) string {
 		return "CSW24"
 	} else if strings.HasPrefix(lexiconName, "TWL") ||
 		strings.HasPrefix(lexiconName, "NWL") ||
-		strings.HasPrefix(lexiconName, "NSWL") {
+		strings.HasPrefix(lexiconName, "NSWL") ||
+		strings.HasPrefix(lexiconName, "WOW") {
 
 		return "NWL23"
 	} else if strings.HasPrefix(lexiconName, "ECWL") || // obsolete name for CEL
