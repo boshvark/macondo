@@ -2,6 +2,8 @@ module github.com/domino14/macondo
 
 go 1.26.1
 
+replace github.com/domino14/word-golib => /Users/boshvark/src/domino14/word-golib
+
 require (
 	github.com/Ingenimax/agent-sdk-go v0.2.63
 	github.com/anthropics/anthropic-sdk-go/v2 v2.18.0
